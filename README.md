@@ -212,32 +212,4 @@ t1_ban_id, t1_ban_id_2, ..., t2_ban_id, t2_ban_id_2, ...
 **Data**: 2026  
 **Repositório**: [Evasão-MOBA](https://github.com/Lophezz/Evasao-MOBA)
 
----
-
-## 📄 Licença
-
-Este projeto é fornecido como está para fins educacionais e de pesquisa.
-
----
-
-## 💡 Próximos Passos & Melhorias
-
-- [ ] Integração com API do LOL para dados em tempo real
-- [ ] Dashboard interativo com Streamlit
-- [ ] Análise de sazonalidade e patches
-- [ ] Segmentação de jogadores por tier (Bronze, Silver, Gold, etc)
-- [ ] Recomendações personalizadas de engajamento
-- [ ] Deploy em produção com MLOps
-
----
-
-## 🤝 Contribuições
-
-Sugestões de melhorias são bem-vindas! Sinta-se livre para:
-- Reportar bugs 🐛
-- Propor novas features 💡
-- Melhorar documentação 📚
-
----
-
 **⭐ Se este projeto foi útil, considere dar uma estrela! ⭐**
